@@ -317,12 +317,6 @@ http://88.212.15.50/live/mb_sexy/index.m3u8
 #EXTVLCOPT:http-referrer=https://muzzone.tv/
 https://streams.adapto.kz/hls/live/muzzone/main_stream.m3u8
 
-#EXTINF:-1 tvg-id="NEWKPOP.us" tvg-name="NEW K-POP" group-title="Música" tvg-language="eng" tvg-quality="1080p",NEW K-POP
-https://ads.its-newid.net/api/manifest.m3u8?ads.service_id=GB17000088V&channel_id=newid_086&tp=samsung_tvplus
-
-#EXTINF:-1 tvg-id="NEWKPOP.us" tvg-name="NEW K-POP" group-title="Música" tvg-language="eng" tvg-quality="1080p",NEW K-POP
-https://newidco-newkid-1-eu.xiaomi.wurl.tv/playlist.m3u8
-
 #EXTINF:-1 tvg-id="Now70s.uk" tvg-name="Now 70s" group-title="Música" tvg-language="eng" tvg-quality="720p",Now 70s
 https://amg01076-amg01076c1-samsung-gb-6682.playouts.now.amagi.tv/playlist.m3u8
 
@@ -347,28 +341,8 @@ https://hls02ns.antenaplay.ro/hls/party-mix-hd/index.m3u8
 #EXTINF:-1 tvg-id="POPWorldTV.es" tvg-name="POP World TV" group-title="Música" tvg-language="eng" tvg-quality="720p",POP World TV
 https://janus.xpbroadcasting.com:8443/hls/popworld.m3u8
 
-#EXTINF:-1 tvg-id="QelloConcertsbyStingray.ca" tvg-name="Qello Concerts by Stingray" group-title="Música" tvg-language="eng" tvg-quality="1080p",Qello Concerts by Stingray
-https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8
-
-#EXTINF:-1 tvg-id="QwestTV.fr" tvg-name="Qwest TV" group-title="Música" tvg-language="eng" tvg-quality="1080p",Qwest TV
-https://amg00447-qwesttv-qwestjazz-cineverse-ve12d.amagi.tv/playlist/amg00447-qwesttv-qwestjazz-cineverse/playlist.m3u8
-
-#EXTINF:-1 tvg-id="QwestTV.fr" tvg-name="Qwest TV" group-title="Música" tvg-language="eng" tvg-quality="576i",Qwest TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 Windows NT 10.0; Win64; x64 AppleWebKit/537.36 KHTML, like Gecko Chrome/144.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-https://op-group1-swiftservehd-1.dens.tv/h/h153/index2.m3u8
-
-#EXTINF:-1 tvg-id="QwestTV.fr" tvg-name="Qwest TV" group-title="Música" tvg-language="eng" tvg-quality="1080p",Qwest TV
-https://qwestjazz-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-qwestjazz-rakuten/CDN/master.m3u8
-
-#EXTINF:-1 tvg-id="QwestTVJazzBeyond.fr" tvg-name="Qwest TV Jazz & Beyond" group-title="Música" tvg-language="eng" tvg-quality="720p",Qwest TV Jazz & Beyond
-https://cdn-ue1-prod.tsv2.amagi.tv/linear/qwestAAAA-qwestjazz-uk-samsungtv/playlist.m3u8
-
 #EXTINF:-1 tvg-id="ScorchTV.tt" tvg-name="Scorch TV" group-title="Música" tvg-language="eng" tvg-quality="1080p",Scorch TV
 https://w6oy7x7jlxrg-hls-live.5centscdn.com/MandETV/955ad3298db330b5ee880c2c9e6f23a0.sdp/playlist.m3u8
-
-#EXTINF:-1 tvg-id="SpektraTV.es" tvg-name="SpektraTV" group-title="Música" tvg-language="eng;spa" tvg-quality="720p",SpektraTV
-https://cloudvideo.servers10.com:8081/8026/tracks-v1a1/index.m3u8
 
 #EXTINF:-1 tvg-id="Star101FM.gu" tvg-name="Star 101 FM" group-title="Música" tvg-language="eng" tvg-quality="720p",Star 101 FM
 https://live2.tensila.com/knut-v-1.choice/hls/master.m3u8
