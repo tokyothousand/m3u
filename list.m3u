@@ -19,12 +19,6 @@ https://cloudvideo.servers10.com:8081/8004/index.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/spektramusictv/picture?width=200&height=200" group-title="Música" tvg-name="Spektra TV España",Spektra TV España
 https://cloudvideo.servers10.com:8081/8026/tracks-v1a1/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://cdn.energeek.cl/logos/EG-Radio-2025_pfp.png" group-title="Música" tvg-name="EnerGeek Radio Chile",EnerGeek Radio Chile HD
-https://cl-2.backend.energeek.cl/bkp/egradioweb/index.m3u8?token=TDTCh4nnelsES
-
-#EXTINF:-1 tvg-logo="https://cdn.energeek.cl/logos/EG-Radio-2025_pfp.png" group-title="Música" tvg-name="EnerGeek Radio Chile",EnerGeek Radio Chile SD
-https://cl-2.backend.energeek.cl/bkp/egradio/mobile/index.m3u8?token=TDTCh4nnelsES
-
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/radioitalia/picture?width=200&height=200" group-title="Música" tvg-name="Radio Italia TV",Radio Italia TV IT
 https://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/master.m3u8
 
@@ -84,12 +78,13 @@ https://ocko-live.ssl.cdn.cra.cz/channels/ocko_gold/playlist/cze/live_hq.m3u8
 
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/OckoExpres/picture?width=200&height=200" group-title="Música" tvg-name="Expres Chequia",Expres Chequia
 https://ocko-live.ssl.cdn.cra.cz/channels/ocko_expres/playlist/cze/live_hq.m3u8
+
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/retromusic/picture?width=200&height=200" group-title="Música" tvg-name="Retro Music TV Chequia",Retro Music TV Chequia
 https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/4FUN.TV/picture?width=200&height=200" group-title="Música" tvg-name="4FUN TV Polonia",4FUN TV Polonia PL
-https://stream.4fun.tv:8888/hls/4f.m3u8
+
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/4FUN.TV/picture?width=200&height=200" group-title="Música" tvg-name="4FUN TV Polonia",4FUN TV Polonia PL
 https://stream.4fun.tv:8888/sd/4fun.m3u8
+
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/Number1FM/picture?width=200&height=200" group-title="Música" tvg-name="Number1 TV Turquía",Number1 TV Turquía
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8
 
@@ -105,8 +100,6 @@ https://stream.cmctv.hr:49998/cmc/live.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/skyfolk.mk/picture?width=200&height=200" group-title="Música" tvg-name="Sky Folk Macedonia del Norte",Sky Folk Macedonia del Norte
 https://eu.live.skyfolk.mk/live.m3u8
 
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/onemusicchannel/picture?width=200&height=200" group-title="Música" tvg-name="1Muz Bielorrusia",1Muz Bielorrusia HD
-http://hz1.teleport.cc/HLS/HD.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/onemusicchannel/picture?width=200&height=200" group-title="Música" tvg-name="1Muz Bielorrusia",1Muz Bielorrusia SD
 http://hz1.teleport.cc/HLS/SD.m3u8
 
@@ -152,15 +145,6 @@ https://dash3.antik.sk/live/test_360_tunebox_medium_atk/playlist.m3u8
 
 #EXTINF:-1 tvg-id="981PearlFM.sx" tvg-name="98.1 Pearl FM" group-title="Música" tvg-language="eng" tvg-quality="720p",98.1 Pearl FM
 https://live2.tensila.com/pearl-v-1.pearlfm/hls/live/mystream.m3u8
-
-#EXTINF:-1 tvg-id="A1.ru" tvg-name="A1" group-title="Música" tvg-language="eng;rus" tvg-quality="576p",A1
-http://31.148.48.15/A1/index.m3u8
-
-#EXTINF:-1 tvg-id="A1.ru" tvg-name="A1" group-title="Música" tvg-language="eng;rus" tvg-quality="576p",A1
-http://s7.merlive.am/Amedia1/index.m3u8
-
-#EXTINF:-1 tvg-id="ACWUGTV.ug" tvg-name="ACW UG TV" group-title="General;Music" tvg-language="eng" tvg-quality="480p",ACW UG TV
-https://live.acwugtv.com/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="AMusicChannel.ng" tvg-name="AMusic Channel" group-title="Música" tvg-language="eng" tvg-quality="720p",AMusic Channel
 http://mn-nl.mncdn.com/amusictv/amusicsrt.stream/playlist.m3u8
@@ -351,26 +335,8 @@ https://amg01076-amg01076c1-samsung-gb-6682.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Now70s.uk" tvg-name="Now 70s" group-title="Música" tvg-language="eng" tvg-quality="720p",Now 70s
 https://lightning-now70s-rakuten.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Now70s.uk" tvg-name="Now 70s" group-title="Música" tvg-language="eng" tvg-quality="720p",Now 70s
-https://lightning-now70s-samsungnz.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Now70s.uk" tvg-name="Now 70s" group-title="Música" tvg-language="eng" tvg-quality="720p",Now 70s
-https://lightningnow70-samsungau.amagi.tv/playlist.m3u8
-
 #EXTINF:-1 tvg-id="Now80s.uk" tvg-name="Now 80s" group-title="Música" tvg-language="eng" tvg-quality="720p",Now 80s
 https://lightning-now80s-rakuten.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Now80s.uk" tvg-name="Now 80s" group-title="Música" tvg-language="eng" tvg-quality="1080p",Now 80s
-https://lightning-now80s-samsungnz.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Now80s.uk" tvg-name="Now 80s" group-title="Música" tvg-language="eng" tvg-quality="720p",Now 80s
-https://lightning-now80s-samsungnz.amagi.tv/playlist720p.m3u8
-
-#EXTINF:-1 tvg-id="Now80s.uk" tvg-name="Now 80s" group-title="Música" tvg-language="eng" tvg-quality="1080p",Now 80s
-https://lightning-now80s-samsungse.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Now80s.uk" tvg-name="Now 80s" group-title="Música" tvg-language="eng" tvg-quality="1080p",Now 80s
-https://lightningnow80-samsungau.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Now80s.uk" tvg-name="Now 80s" group-title="Música" tvg-language="eng" tvg-quality="1080p",Now 80s
 https://samsunguk-lightning-now80s-samsunguk-n908q.amagi.tv/playlist/samsunguk-lightning-now80s-samsunguk/playlist.m3u8
@@ -403,9 +369,6 @@ https://qwestjazz-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-qwestjazz-rakute
 
 #EXTINF:-1 tvg-id="QwestTVJazzBeyond.fr" tvg-name="Qwest TV Jazz & Beyond" group-title="Música" tvg-language="eng" tvg-quality="720p",Qwest TV Jazz & Beyond
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/qwestAAAA-qwestjazz-uk-samsungtv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="QwestTVJazzBeyond.fr" tvg-name="Qwest TV Jazz & Beyond" group-title="Música" tvg-language="eng" tvg-quality="1080p",Qwest TV Jazz & Beyond
-https://samsungau-qwestjazz-samsungtv-zw2jc.amagi.tv/playlist/samsungau-qwestjazz-samsungtv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ScorchTV.tt" tvg-name="Scorch TV" group-title="Música" tvg-language="eng" tvg-quality="1080p",Scorch TV
 https://w6oy7x7jlxrg-hls-live.5centscdn.com/MandETV/955ad3298db330b5ee880c2c9e6f23a0.sdp/playlist.m3u8
@@ -515,18 +478,6 @@ https://amg01131-tracetv-traceurban-glewed-g705j.amagi.tv/playlist.m3u8
 https://amg01131-tracetv-traceurban-klowdtv-utiqd.amagi.tv/playlist/amg01131-tracetv-traceurban-klowdtv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TraceUrban.fr" tvg-name="Trace Urban" group-title="Música" tvg-language="eng;fra;por" tvg-quality="1080p",Trace Urban
-https://amg01131-tracetv-traceurbanse-samsungse-ov22d.amagi.tv/playlist/amg01131-tracetv-traceurbanse-samsungse/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TraceUrban.fr" tvg-name="Trace Urban" group-title="Música" tvg-language="eng;fra;por" tvg-quality="1080p",Trace Urban
-https://amg01131-tracetv-traceurbanuk-samsunguk-6r213.amagi.tv/playlist/amg01131-tracetv-traceurbanuk-samsunguk/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TraceUrban.fr" tvg-name="Trace Urban" group-title="Música" tvg-language="eng;fra;por" tvg-quality="1080p",Trace Urban
-https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-traceurban-samsungnz/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TraceUrban.fr" tvg-name="Trace Urban" group-title="Música" tvg-language="eng;fra;por" tvg-quality="1080p",Trace Urban
-https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01131-tracetv-traceurbanit-samsungit/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TraceUrban.fr" tvg-name="Trace Urban" group-title="Música" tvg-language="eng;fra;por" tvg-quality="1080p",Trace Urban
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://trace.plus
 https://channels.trace.plus/Traceprod/URBAN_FR_hd/index.m3u8
@@ -535,9 +486,6 @@ https://channels.trace.plus/Traceprod/URBAN_FR_hd/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://trace.plus
 https://channels.trace.plus/Traceprod/URBAN_INTER_hd/index.m3u8
-
-#EXTINF:-1 tvg-id="TraceUrban.fr" tvg-name="Trace Urban" group-title="Música" tvg-language="eng;fra;por" tvg-quality="1080p",Trace Urban
-https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="VAMTV.cw" tvg-name="VAM TV" group-title="Música" tvg-language="eng;nld;pap" tvg-quality="720p",VAM TV
 https://sincerecloud.stream/loadbalancer/public/J9EmQQGf.m3u8
