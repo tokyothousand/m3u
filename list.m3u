@@ -520,7 +520,7 @@ https://59ef525c24caa.streamlock.net/tvurbano/tvurbano/playlist.m3u8
 https://abr.de1se01.v2beat.live/playlist.m3u8
 #EXTINF:-1 tvg-id="VAMTV.cw@SD" tvg-logo="https://i.imgur.com/CD1PffA.png" group-title="Musica",VAM TV
 https://sincerecloud.stream/loadbalancer/public/J9EmQQGf.m3u8
-#EXTINF:-1 tvg-id="VantageMusic.ee@HD" tvg-logo="https://vantagetv.eu/vantage_music.png" group-title="Music",Vantage Music
+#EXTINF:-1 tvg-id="VantageMusic.ee@HD" tvg-logo="https://vantagetv.eu/vantage_music.png" group-title="Musica",Vantage Music
 https://hls.lulzy.eu/vmusic_1080/index.m3u8
 #EXTINF:-1 tvg-id="VenusMedia.py@SD" tvg-logo="https://i.imgur.com/XwmUbfp.png" group-title="Musica",Venus Media
 https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8
@@ -555,15 +555,3 @@ https://gjirafa-video-live.gjirafa.net/gjvideo-live/j3a-n14-2pf-g3s/index.m3u8
 #EXTINF:-1 tvg-id="ZweiMusicTelevision.de@SD" tvg-logo="https://i.imgur.com/RbdpCNf.png" group-title="Musica",Zwei Music Television
 https://zweiapp.b-cdn.net/1080p/index.m3u8
 
-
-#EXTINF:-1 tvg-id="VevoPop.us" tvg-logo="https://i.imgur.com/DPqMpQC.png" group-title="Music",Vevo Pop
-https://cloudfront.net
-
-#EXTINF:-1 tvg-id="Vevo80s.us" tvg-logo="https://i.imgur.com/DPqMpQC.png" group-title="Music",Vevo 80s
-https://cloudfront.net
-
-#EXTINF:-1 tvg-id="Vevo90s.us" tvg-logo="https://i.imgur.com/DPqMpQC.png" group-title="Music",Vevo 90s
-https://cloudfront.net
-
-#EXTINF:-1 tvg-id="VevoRetroRock.us" tvg-logo="https://i.imgur.com/DPqMpQC.png" group-title="Music",Vevo Retro Rock
-https://cloudfront.net
